@@ -181,7 +181,7 @@ function historyMotivation(){
   const cards=()=>scenes.map(scene=>'<article class="history-motion-card"><img src="'+scene.img+'" alt="'+esc(scene.title)+'" loading="lazy"><div class="history-motion-caption"><small>'+esc(scene.subtitle)+'</small><strong>'+esc(scene.title)+'</strong></div></article>').join('');
   return '<section class="history-motivation" aria-label="ҰБТ-ға мотивация">'
     +'<div class="history-motivation-spark" aria-hidden="true">✦ ҰБТ ТАРИХ · БІЛІМГЕ ҚАДАМ ✦</div>'
-    +'<span class="history-motivation-greet">Қош келдің, '+esc(student.split(/\\s+/)[0])+'!</span>'
+    +'<span class="history-motivation-greet">Қош келдің, '+esc(student.trim().split(" ")[0])+'!</span>'
     +'<h1>ҰБТ күн сайын жақындап келеді,</h1>'
     +'<p class="history-motivation-sub">Дайындықты ертеңге қалдырма!</p>'
     +'<p class="history-motivation-desc">Тарихты меңгер. Өзіңе сен. Мақсатыңа бүгіннен бастап қадам жаса!</p>'
