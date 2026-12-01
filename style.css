@@ -110,3 +110,77 @@
     line-height:1.5;
   }
 }
+
+
+/* Signed-in homepage motivational introduction only — keeps other pages intact. */
+.home-history-theme .history-motivation{
+  position:relative;isolation:isolate;overflow:hidden;
+  background:radial-gradient(ellipse at 85% 0%,#f4dfb7 0%,transparent 43%),linear-gradient(135deg,#ffffff 0%,#fffaf1 52%,#f9ecdc 100%);
+  border:1px solid #ecd9bd;border-radius:26px;
+  padding:46px 0 28px;margin:0 0 28px;
+  box-shadow:0 12px 34px rgba(108,73,29,.08);
+  text-align:center;color:#442d20;
+}
+.home-history-theme .history-motivation:before{
+  content:"";position:absolute;z-index:-1;top:-105px;left:-55px;width:260px;height:260px;
+  border:1px solid #ddb46d66;border-radius:50%;
+  box-shadow:0 0 0 38px #e8cf9e20,0 0 0 78px #e8cf9e1a;
+}
+.home-history-theme .history-motivation-spark{font-size:12px;letter-spacing:3px;font-weight:850;color:#ab7841;margin:0 18px 16px}
+.home-history-theme .history-motivation-greet{display:inline-block;margin:0 18px 11px;padding:9px 16px;color:#8f5826;background:#f6e8cf;border:1px solid #eed4a4;border-radius:30px;font-size:13px;font-weight:800}
+.home-history-theme .history-motivation h1{font-size:clamp(25px,3.8vw,47px);line-height:1.17;letter-spacing:-.7px;margin:0 auto 8px;max-width:860px;padding:0 22px;color:#3b291f;font-weight:900}
+.home-history-theme .history-motivation-sub{font-size:clamp(22px,3vw,36px);line-height:1.28;font-weight:850;color:#b47930;margin:0 18px 16px}
+.home-history-theme .history-motivation-desc{font-size:15px;color:#7e726a;line-height:1.7;max-width:630px;margin:0 auto 22px;padding:0 20px}
+.home-history-theme .history-motivation-action{
+  display:inline-flex;align-items:center;justify-content:center;gap:15px;
+  border:0;border-radius:100px;padding:15px 29px;
+  background:linear-gradient(115deg,#b7762c,#efc579 55%,#bf8135);color:#39291e;
+  font-size:15px;font-weight:900;box-shadow:0 9px 21px #96662f32;cursor:pointer;
+  transition:transform .18s ease,filter .18s ease;
+}
+.home-history-theme .history-motivation-action:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.home-history-theme .history-motivation-action:focus-visible{outline:3px solid #8160cd;outline-offset:4px}
+.home-history-theme .history-motivation-action span{font-size:21px;line-height:1}
+.home-history-theme .history-motivation-reel{
+  position:relative;overflow:hidden;width:100%;margin:36px 0 18px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)
+}
+.home-history-theme .history-motivation-track{
+  display:flex;width:max-content;gap:17px;
+  animation:ubt-history-reel 35s linear infinite;
+  will-change:transform;
+}
+.home-history-theme .history-motivation-reel:hover .history-motivation-track{animation-play-state:paused}
+.home-history-theme .history-motivation-set{display:flex;gap:17px;flex:none}
+.home-history-theme .history-motion-card{
+  position:relative;flex:0 0 285px;width:285px;height:193px;
+  overflow:hidden;border:2px solid #fff4db;border-radius:18px;
+  box-shadow:0 5px 17px #6d4b2e26;text-align:left;background:#ddb88a
+}
+.home-history-theme .history-motion-card img{display:block;width:100%;height:100%;object-fit:cover}
+.home-history-theme .history-motion-caption{
+  position:absolute;bottom:0;left:0;right:0;padding:25px 16px 13px;
+  background:linear-gradient(0deg,#352317ed 4%,transparent 100%);color:white
+}
+.home-history-theme .history-motion-caption small{display:block;font-size:11px;color:#ffe9ba;letter-spacing:1px}
+.home-history-theme .history-motion-caption strong{display:block;font-size:18px;line-height:1.3}
+.home-history-theme .history-motivation-foot{font-size:12px;color:#a57a48;font-weight:800;letter-spacing:.8px;padding:0 16px}
+@keyframes ubt-history-reel{to{transform:translateX(calc(-50% - 8.5px))}}
+@media(max-width:720px){
+  .home-history-theme .history-motivation{padding:30px 0 23px;border-radius:19px}
+  .home-history-theme .history-motivation-spark{letter-spacing:1.5px;font-size:10px}
+  .home-history-theme .history-motivation-greet{margin-bottom:12px}
+  .home-history-theme .history-motivation h1{font-size:27px;letter-spacing:-.4px}
+  .home-history-theme .history-motivation-sub{font-size:23px}
+  .home-history-theme .history-motivation-desc{font-size:13px}
+  .home-history-theme .history-motivation-action{font-size:14px;padding:13px 21px}
+  .home-history-theme .history-motivation-reel{margin-top:28px}
+  .home-history-theme .history-motion-card{width:232px;height:163px;flex-basis:232px}
+  .home-history-theme .history-motion-caption strong{font-size:16px}
+  .home-history-theme .history-motivation-foot{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-history-theme .history-motivation-track{animation:none}
+  .home-history-theme .history-motivation-action{transition:none}
+}
